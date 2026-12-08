@@ -1,5 +1,10 @@
 # 协作环境
 
+## 2026-12-08：思政刷题盲点
+
+- 使用 PyMuPDF 读取手写原卷、核对题面与参考答案，使用 Ruby 检查 YAML。过程文件位于 Git 忽略的 `.agent/work/sizheng/`。
+- 当前分支为 `main`，推送目标为 `origin/main`。
+
 ## 2026-11-28：洛谷 P5729 工艺品制作
 
 - 使用 Codex 整理 Markdown，Ruby 标准库检查笔记结构，Apple Clang 17 编译和运行参考代码。验证中间文件位于已忽略的 `.agent/work/p5729/`。

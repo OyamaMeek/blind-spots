@@ -436,7 +436,7 @@
 - **实际实现的功能与改动**
   - 归档 14 道题，包含 9 道星标题和 10 道错题，其中 5 道重合。保留题面、页码、原作答、参考答案和复习要点。
   - 补充第 150 题和第 1132 题疑问笔记的原作答及订正，并与合辑互相链接。
-  - 核对 14 道题的题干、选项及参考答案，检查 3 份笔记的 YAML 和 4 条相对链接。检查通过。
+  - 核对 14 道题的题干、选项及参考答案，检查 3 份笔记的 YAML、4 条相对链接和 `git diff --cached --check`。检查通过。
 
 - **涉及文件**
   - `general/ideological-morality-and-law/2026-12-08-思政刷题盲点.md`
@@ -445,6 +445,6 @@
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`
   - `docs/CHANGELOG.md`
 
-- **Git 提交**　待提交。
+- **Git 提交**　`441eba48487896793acc106b4029f4838e4796d1 docs: 归档 261208 思政刷题盲点`，已推送至 `origin/main`。
 
 ---

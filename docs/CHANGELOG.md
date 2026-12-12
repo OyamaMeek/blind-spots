@@ -465,6 +465,6 @@
   - `math/linear-algebra/` 中 4 份新笔记、2 份 11 月笔记
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`docs/CHANGELOG.md`
 
-- **Git 提交**　待提交
+- **Git 提交**　`bf196415f635a5befcb7c8513b27c304cd38b63d docs: 整理 261212 数学错题与方法卡点`，已推送至 `origin/main`。
 
 ---

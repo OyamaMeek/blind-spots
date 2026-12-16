@@ -482,6 +482,6 @@
   - `reports/2026-12-16-工科数分与高数复习重点.md`
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`docs/CHANGELOG.md`
 
-- **Git 提交**　待提交
+- **Git 提交**　`2c730d014e117a840579acc15b43b458e560bc48 docs: 整理工科数分与高数复习重点`，已推送至 `origin/main`。
 
 ---

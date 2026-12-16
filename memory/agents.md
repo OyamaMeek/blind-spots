@@ -1,5 +1,9 @@
 # 协作环境
 
+## 2026-12-16 · 工科数分与高数复习重点
+
+- 使用 Codex、终端和 Ruby 标准库核对本地 Markdown、YAML 与相对链接。仓库无 `scripts/review.py`，当前分支为 `main`，跟踪 `origin/main`。
+
 ## 2026-12-12：整理 261212 数学错题
 
 - 使用 PyMuPDF 读取本地 PDF 的文字与笔迹信息，工作目录为已忽略的 `.agent/work/261212/`。当前分支为 `main`，跟踪 `origin/main`。

@@ -499,6 +499,6 @@
   - `reports/2026-12-17-线性代数复习重点.md`
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`docs/CHANGELOG.md`
 
-- **Git 提交**　待提交
+- **Git 提交**　`329a0ce2aa52cf099e70b703b0ed18db09cc2f44 docs: 整理线性代数复习重点`，已推送至 `origin/main`。
 
 ---

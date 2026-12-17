@@ -1,5 +1,9 @@
 # 协作环境
 
+## 2026-12-17 · 线性代数复习重点
+
+- Codex 读取本地笔记与数学错题索引，使用 Ruby 的 YAML 和 Matrix 核对统计与计算。仓库没有 `scripts/review.py`。
+
 ## 2026-12-16 · 工科数分与高数复习重点
 
 - 使用 Codex、终端和 Ruby 标准库核对本地 Markdown、YAML 与相对链接。仓库无 `scripts/review.py`，当前分支为 `main`，跟踪 `origin/main`。
